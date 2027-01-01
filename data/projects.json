@@ -5333,7 +5333,7 @@
       "reviewed": "2027-01-01",
       "submittedBy": "unshittify",
       "draft": false,
-      "added": null,
+      "added": "2027-01-01",
       "summary": "A first-generation Chromecast has to be set up again after a factory reset or a new Wi-Fi password. In December 2026 the builder's Google Home app did not list the 2013 model, even after Google said in September that it had fixed setup for some older devices. Fernando Jardim's two scripts do the setup from a Mac with only the tools macOS includes."
     }
   ]
