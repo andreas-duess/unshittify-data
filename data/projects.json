@@ -5362,7 +5362,7 @@
       "reviewed": "2027-01-01",
       "submittedBy": "unshittify",
       "draft": false,
-      "added": null,
+      "added": "2027-01-01",
       "summary": "The stock Kindle library is one flat list, and Amazon's delivery service decides how books arrive. Josh Palmer keeps his books in ordinary folders in iCloud Drive instead: fiction, classics, philosophy and a few more shelves, with series in numbered subfolders. An agent checks each EPUB, picks the best edition, fixes a cover that would look tiny as a thumbnail and files the book on a shelf."
     },
     {
@@ -5371,7 +5371,7 @@
       "id": 173,
       "title": "kindle-dash",
       "seoTitle": "kindle-dash: a jailbroken Kindle Scribe as an e-ink home dashboard with Home Assistant lights, calendar, weather and a morning paper",
-      "device": "Kindle Scribe, jailbroken; a Mac mini running Home Assistant access, the Python server and optional LM Studio",
+      "device": "Kindle Scribe, jailbroken; a Mac mini running the Python server, with Home Assistant and optionally LM Studio",
       "category": "home",
       "ai": "hermes agent (runtime)",
       "evidence": "experimental",
@@ -5392,7 +5392,7 @@
       "reviewed": "2027-01-01",
       "submittedBy": "unshittify",
       "draft": false,
-      "added": null,
+      "added": "2027-01-01",
       "summary": "nelsongallardo turned a jailbroken Kindle Scribe into a wall dashboard served from a Mac mini. A web app opens full screen at boot and rotates through Today (weather, rain warning, Tube disruptions and the day's events), a calendar from Google Calendar iCal links, a 5-day forecast and a feed of tweets. A Home screen has one tile per Home Assistant light, plus All on, All off and Good night."
     }
   ]
