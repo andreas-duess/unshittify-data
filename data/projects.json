@@ -1,6 +1,6 @@
 {
   "source": "https://unshittify.dev",
-  "count": 168,
+  "count": 170,
   "projects": [
     {
       "slug": "respira",
@@ -5231,8 +5231,76 @@
       "reviewed": "2026-12-29",
       "submittedBy": "unshittify",
       "draft": false,
-      "added": null,
+      "added": "2026-12-29",
       "summary": "The PETKIT Fresh Element Solo feeder works through the PETKIT app, an account and the company's cloud. Oinq wanted their two feeders to run locally, so they replaced the stock firmware with ESPHome firmware that runs on the ESP32 already in the feeder, with no extra board. For PETKIT litter boxes, fountains and other feeders, [PetKit Local](/p/petkit-local/) replaces the cloud instead of the firmware."
+    },
+    {
+      "slug": "mbox2-mini-open-firmware",
+      "url": "https://unshittify.dev/p/mbox2-mini-open-firmware/",
+      "id": 169,
+      "title": "Mbox 2 Mini open firmware",
+      "seoTitle": "Mbox 2 Mini open firmware: the Digidesign/Avid interface as a standard USB audio device on Windows 11, macOS and Linux",
+      "device": "Digidesign/Avid Mbox 2 Mini USB audio interface (TI TUSB3200A); installers for Windows 11 and Linux x86_64",
+      "category": "audio",
+      "ai": "none documented",
+      "evidence": "public",
+      "aiRole": "No AI use documented in the README, the commits or the repo files.",
+      "caveats": "Mbox 2 Mini only: the full-size Mbox 2 and the Mbox 2 Pro are different hardware. The USB installer replaces Avid's firmware and cannot back it up; a backup, and any way back to Avid's firmware, needs the wired install (opening the case and soldering two wires to a 0.65 mm pitch chip, with a Raspberry Pi or an I2C adapter). Losing power during the 20-second write also means the wired install. Recording is 16-bit (playback 24-bit), and input and output share one sample rate. The installers are not code-signed. The Linux installer was tested against a simulated Mbox, not a real one. macOS works from a user report, with no installer for it. Not affiliated with Avid.",
+      "evidenceNote": "Public code, GPL-3.0, 26 commits from 17 October to 31 December 2026, releases v1.0.0 to v1.1.0, 5 stars. Six closed issues, including other owners flashing it from a Linux laptop and running it on macOS 15. Firmware written from TI's documentation, with its own USB ID from pid.codes. Submitted by a user, not the builder.",
+      "repo": "ItsMeATaco/mbox2-mini-open-firmware",
+      "links": [
+        {
+          "label": "repo",
+          "url": "https://github.com/ItsMeATaco/mbox2-mini-open-firmware"
+        },
+        {
+          "label": "release v1.1.0",
+          "url": "https://github.com/ItsMeATaco/mbox2-mini-open-firmware/releases/tag/v1.1.0"
+        },
+        {
+          "label": "macOS report",
+          "url": "https://github.com/ItsMeATaco/mbox2-mini-open-firmware/issues/5"
+        }
+      ],
+      "reviewed": "2027-01-01",
+      "submittedBy": "unshittify",
+      "draft": false,
+      "added": null,
+      "summary": "Avid's last Mbox 2 driver is from 2010. On Windows 11 it loads only with Memory Integrity turned off, and the builder reports blue screens and sound that drops out. ItsMeATaco wrote new firmware for the interface's TI USB audio chip that makes the Mbox 2 Mini a standard USB audio device. Windows 11, Linux and macOS then use their own drivers, with nothing added to the kernel."
+    },
+    {
+      "slug": "densha-de-go-controller",
+      "url": "https://unshittify.dev/p/densha-de-go-controller/",
+      "id": 170,
+      "title": "DenshaDeGo Controller",
+      "seoTitle": "DenshaDeGo: a Windows library for Taito's PS2 Densha de GO! Shinkansen USB train controller",
+      "device": "Taito Densha de GO! Shinkansen controller for the PlayStation 2 (USB, 0AE4:0005); Windows with a libusb-compatible driver",
+      "category": "computer",
+      "ai": "none documented",
+      "evidence": "public",
+      "aiRole": "The builder says no AI was used.",
+      "caveats": "A library for developers: you build it from source, or run the example console app from the release. Windows only, and the controller first needs a libusb or WinUSB driver set up, for example with Zadig. It does not yet appear as a game controller (XInput) to games, which the builder lists as a plan. One commit from February 2024 and a release in November 2024; no activity since.",
+      "evidenceNote": "Public code, LGPL, one commit and release 1.0.0, 0 stars. Based on Tralsys's dgoCtrlUSB mod and an older Japanese driver that is no longer available; both credited. Submitted by the builder.",
+      "repo": "Adorkable/DenshaDeGo",
+      "links": [
+        {
+          "label": "repo",
+          "url": "https://github.com/Adorkable/DenshaDeGo"
+        },
+        {
+          "label": "release 1.0.0",
+          "url": "https://github.com/Adorkable/DenshaDeGo/releases"
+        },
+        {
+          "label": "Tralsys dgoCtrlUSB",
+          "url": "https://github.com/Tralsys/TR.BIDSsvMOD.dgoCtrlUSB"
+        }
+      ],
+      "reviewed": "2027-01-01",
+      "submittedBy": "unshittify",
+      "draft": false,
+      "added": null,
+      "summary": "Taito made the Densha de GO! Shinkansen controller for the PlayStation 2, and it connects over USB rather than the PS2 controller port. No computer driver was ever made for it, and a fan-made Japanese driver has disappeared. Ian G's C# library, built on LibUsbDotNet, lets a Windows program use it for train simulators, as a music controller or anything else."
     }
   ]
 }
