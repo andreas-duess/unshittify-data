@@ -1,6 +1,6 @@
 {
   "source": "https://unshittify.dev",
-  "count": 171,
+  "count": 173,
   "projects": [
     {
       "slug": "respira",
@@ -5335,6 +5335,65 @@
       "draft": false,
       "added": "2027-01-01",
       "summary": "A first-generation Chromecast has to be set up again after a factory reset or a new Wi-Fi password. In December 2026 the builder's Google Home app did not list the 2013 model, even after Google said in September that it had fixed setup for some older devices. Fernando Jardim's two scripts do the setup from a Mac with only the tools macOS includes."
+    },
+    {
+      "slug": "kindle-books-wifi-sync",
+      "url": "https://unshittify.dev/p/kindle-books-wifi-sync/",
+      "id": 172,
+      "title": "Kindle library with folders and Wi-Fi sync",
+      "seoTitle": "An agent-managed Kindle library: book folders from a Mac, synced to a jailbroken Kindle over Wi-Fi without Amazon",
+      "device": "Jailbroken Kindle running KOReader, with an SSH client on the device; a Mac serving an iCloud Drive Books folder with Python 3 and SSH",
+      "category": "computer",
+      "ai": "coding agent",
+      "evidence": "experimental",
+      "aiRole": "An agent checks each EPUB, fixes its cover, files it on a shelf and can start a sync over SSH; the write-up gives step-by-step instructions for that agent. The gist does not say who wrote the two scripts.",
+      "caveats": "Needs a Kindle that runs shell scripts from its library, which stock Kindle software cannot do: in practice a jailbroken Kindle with KOReader. One-way mirror with automatic deletion: if a shelf is missing or not yet downloaded on the Mac, the next sync deletes those books on the Kindle, including books added only on the Kindle. Back up books and reading data first and start with an empty folder. Moving a book can lose its reading progress: the script removes a different sidecar name from the one KOReader uses by default. The Kindle accepts an unknown host key and unpacks whatever the Mac sends, so use it only on a trusted network. Reading progress and highlights are not backed up. A day old at review, one person's setup, with paths and names replaced by examples.",
+      "evidenceNote": "Public gist by Josh Palmer: a detailed write-up and two short scripts (shell on the Kindle, Python on the Mac), posted 1 January 2027 with two revisions. No licence stated and no report from anyone else.",
+      "links": [
+        {
+          "label": "gist",
+          "url": "https://gist.github.com/joshp123/c83015a9bfbe3a55a8a149b93cec0810"
+        },
+        {
+          "label": "KOReader",
+          "url": "https://koreader.rocks/"
+        }
+      ],
+      "reviewed": "2027-01-01",
+      "submittedBy": "unshittify",
+      "draft": false,
+      "added": null,
+      "summary": "The stock Kindle library is one flat list, and Amazon's delivery service decides how books arrive. Josh Palmer keeps his books in ordinary folders in iCloud Drive instead: fiction, classics, philosophy and a few more shelves, with series in numbered subfolders. An agent checks each EPUB, picks the best edition, fixes a cover that would look tiny as a thumbnail and files the book on a shelf."
+    },
+    {
+      "slug": "kindle-dash",
+      "url": "https://unshittify.dev/p/kindle-dash/",
+      "id": 173,
+      "title": "kindle-dash",
+      "seoTitle": "kindle-dash: a jailbroken Kindle Scribe as an e-ink home dashboard with Home Assistant lights, calendar, weather and a morning paper",
+      "device": "Kindle Scribe, jailbroken; a Mac mini running Home Assistant access, the Python server and optional LM Studio",
+      "category": "home",
+      "ai": "hermes agent (runtime)",
+      "evidence": "experimental",
+      "aiRole": "No AI use documented for writing the code. At run time a Hermes agent writes the stories for the three-page morning paper, and a local model in LM Studio picks and summarises tweets for the Feed screen; prices, layout and checks are ordinary code.",
+      "caveats": "Needs a jailbroken Kindle Scribe: the install writes to the read-only system partition and registers a web app in the Kindle's app database (a backup of it is kept). Built for one household in London: Tube status, Europe/London time and a portfolio read from the builder's own ledger tool. The Feed and the paper read X through a logged-in browser on the Mac, which may break when X changes its site. The SSH tunnel key, its authorized_keys entry and the Mac's SSH config are set up by hand. The device passcode has to be off, or timed wake-ups stop at the lock screen. Only the weather screen is shown in the repo.",
+      "evidenceNote": "Public code, GPL-3.0, 14 commits from 23 November 2026 to 1 January 2027, 2 stars, no releases. Lint, type checks and tests in the repo; an install script fills in placeholders. One screenshot.",
+      "repo": "nelsongallardo/kindle-dash",
+      "links": [
+        {
+          "label": "repo",
+          "url": "https://github.com/nelsongallardo/kindle-dash"
+        },
+        {
+          "label": "morning paper agent",
+          "url": "https://github.com/nelsongallardo/kindle-dash/blob/main/hermes/morning-paper.md"
+        }
+      ],
+      "reviewed": "2027-01-01",
+      "submittedBy": "unshittify",
+      "draft": false,
+      "added": null,
+      "summary": "nelsongallardo turned a jailbroken Kindle Scribe into a wall dashboard served from a Mac mini. A web app opens full screen at boot and rotates through Today (weather, rain warning, Tube disruptions and the day's events), a calendar from Google Calendar iCal links, a 5-day forecast and a feed of tweets. A Home screen has one tile per Home Assistant light, plus All on, All off and Good night."
     }
   ]
 }
