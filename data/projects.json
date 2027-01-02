@@ -5422,7 +5422,7 @@
       "reviewed": "2027-01-02",
       "submittedBy": "unshittify",
       "draft": false,
-      "added": null,
+      "added": "2027-01-02",
       "summary": "The Onkyo TX-NR545 has a manual graphic equalizer in its firmware, but the menu is hidden on this model. The pricier TX-NR646 and TX-NR747, on the same firmware base, show it. The difference is a single bit in a per-model feature table in the main processor's firmware."
     }
   ]
